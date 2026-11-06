@@ -4,5 +4,6 @@
 
 ## Troubleshooting
 - [Spring Batch 커넥션 점유 최적화](Spring-Batch-커넥션-점유-최적화)
+- [[Spring Batch 커넥션 점유 최적화]]
 
 ## 기술 문서
